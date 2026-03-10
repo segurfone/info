@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Segurfone | Ahorra en luz y telecomunicaciones</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#f3f8ff;
+color:#0f172a;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#1e73be;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#0f172a;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(135deg,#1e73be,#0f3c78);
+color:white;
+padding:90px 10%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero h1{
+font-size:44px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.btn{
+background:white;
+color:#1e73be;
+padding:14px 28px;
+border-radius:8px;
+font-weight:600;
+text-decoration:none;
+transition:0.2s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.hero img{
+width:350px;
+max-width:100%;
+}
+
+/* SERVICIOS */
+
+.services{
+padding:80px 10%;
+text-align:center;
+}
+
+.services h2{
+margin-bottom:40px;
+font-size:32px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 20px rgba(0,0,0,0.05);
+border:1px solid #e6efff;
+}
+
+.card img{
+width:60px;
+margin-bottom:15px;
+}
+
+/* BENEFICIOS */
+
+.benefits{
+background:#e8f2ff;
+padding:80px 10%;
+text-align:center;
+}
+
+.benefits ul{
+max-width:600px;
+margin:auto;
+font-size:18px;
+line-height:2;
+}
+
+/* COMPAÑIAS */
+
+.companies{
+padding:80px 10%;
+text-align:center;
+}
+
+.logos{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+font-size:22px;
+font-weight:600;
+color:#1e73be;
+}
+
+/* COMO FUNCIONA */
+
+.how{
+background:#e8f2ff;
+padding:80px 10%;
+text-align:center;
+}
+
+.steps{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:30px;
+}
+
+.step{
+background:white;
+padding:25px;
+border-radius:10px;
+width:250px;
+box-shadow:0 6px 15px rgba(0,0,0,0.05);
+}
+
+/* CTA */
+
+.cta{
+padding:80px 10%;
+text-align:center;
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+/* FAQ */
+
+.faq{
+background:#e8f2ff;
+padding:80px 10%;
+}
+
+.faq h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.faq-item{
+background:white;
+padding:20px;
+border-radius:8px;
+margin:15px auto;
+max-width:600px;
+}
+
+/* CONTACTO */
+
+.contacto{
+padding:80px 10%;
+background:#f3f8ff;
+}
+
+.contacto h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.contact-container{
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+justify-content:center;
+align-items:center;
+}
+
+.contact-info{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+max-width:350px;
+}
+
+.contact-info p{
+margin-top:10px;
+font-size:17px;
+}
+
+.mapa{
+width:450px;
+max-width:100%;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* FOOTER */
+
+footer{
+background:#0f3c78;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero img{
+margin-top:40px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Segurfone</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Ahorra en tu factura de luz y telecomunicaciones</h1>
+
+<p>En Segurfone analizamos tu factura y te ayudamos a pagar menos en electricidad y encontrar la mejor fibra y móvil.</p>
+
+<a class="btn" href="#contacto">Consulta gratuita</a>
+
+</div>
+
+</section>
+
+
+<section class="services" id="servicios">
+
+<h2>Nuestros servicios</h2>
+
+<div class="service-grid">
+
+<div class="card">
+
+<h3>⚡ Ahorro en luz</h3>
+
+<p>Analizamos tu contrato eléctrico para reducir tu factura cada mes.</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>🌐 Instalación de fibra</h3>
+
+<p>Te ayudamos a instalar fibra rápida en tu casa con las mejores compañías.</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>📱 Líneas móviles</h3>
+
+<p>Tarifas de móvil baratas y adaptadas a lo que realmente necesitas.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="benefits">
+
+<h2>Por qué elegir Segurfone</h2>
+
+<ul>
+
+<li>✔ Estudio gratuito de tu factura</li>
+<li>✔ Ahorro real en electricidad</li>
+<li>✔ Instalación rápida de fibra</li>
+<li>✔ Comparativa entre operadoras</li>
+<li>✔ Asesoramiento personalizado</li>
+
+</ul>
+
+</section>
+
+
+<section class="companies">
+
+<h2>Trabajamos con compañías como</h2>
+
+<div class="logos">
+
+<span>O2</span>
+<span>Lowi</span>
+<span>Digi</span>
+
+</div>
+
+</section>
+
+
+<section class="how">
+
+<h2>Cómo funciona</h2>
+
+<div class="steps">
+
+<div class="step">
+
+<h3>1️⃣ Contacta</h3>
+
+<p>Nos envías tu factura o nos dices qué necesitas.</p>
+
+</div>
+
+<div class="step">
+
+<h3>2️⃣ Analizamos</h3>
+
+<p>Comparamos las mejores tarifas disponibles.</p>
+
+</div>
+
+<div class="step">
+
+<h3>3️⃣ Empieza a ahorrar</h3>
+
+<p>Te ayudamos a cambiar de tarifa o instalar tu nueva conexión.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="cta">
+
+<h2>Empieza a ahorrar hoy</h2>
+
+<a class="btn" href="#contacto">Solicitar estudio gratuito</a>
+
+</section>
+
+
+<section class="faq">
+
+<h2>Preguntas frecuentes</h2>
+
+<div class="faq-item">
+
+<h3>¿El estudio es gratuito?</h3>
+<p>Sí, analizamos tu factura sin coste.</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>¿Cuánto puedo ahorrar?</h3>
+<p>Muchos clientes reducen entre un 10% y un 30% su factura.</p>
+
+</div>
+
+</section>
+
+
+<section class="contacto" id="contacto">
+
+<h2>Contacto</h2>
+
+<div class="contact-container">
+
+<div class="contact-info">
+
+<h3>Información de contacto</h3>
+
+<p><strong>📞 Teléfono:</strong> +34 607294917</p>
+
+<p><strong>📧 Email:</strong> segurfone@gmail.com</p>
+
+<p><strong>📍 Ubicación:</strong>Carrer del riu, Nº9, Cullera(46400), Valencia</p>
+
+</div>
+
+<div class="mapa">
+
+<iframe 
+src="https://www.google.com/maps?q=Carrer del riu 9Cullera,Valencia&output=embed"
+width="100%" 
+height="300" 
+style="border:0;" 
+allowfullscreen="" 
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>©️ 2026 Segurfone</p>
+<p>Ahorro en luz | Fibra | Líneas móviles</p>
+
+</footer>
+
+</body>
+</html>
